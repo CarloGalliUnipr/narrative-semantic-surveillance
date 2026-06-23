@@ -1,0 +1,12 @@
+concept,n_neighbors_T1,n_neighbors_T2,n_persistent_neighbors,n_new_neighbors_T2,n_lost_neighbors_after_T1,neighbor_jaccard,persistent_neighbors,new_neighbors_T2,lost_neighbors_after_T1
+anxiety,5,3,0,3,5,0.0,,"mouth, self, work","doctor, friend, management, support, tooth"
+doctor,2,2,0,2,2,0.0,,"management, self","anxiety, gum"
+mouth,2,4,0,4,2,0.0,,"anxiety, friend, relief, work","appointment, tooth"
+pain,2,2,0,2,2,0.0,,"home, relief","appointment, tooth"
+self,3,2,0,2,3,0.0,,"anxiety, doctor","gum, problem, tooth"
+tooth,10,1,1,0,9,0.1,appointment,,"anxiety, gum, management, mouth, pain, problem, self, support, waiting"
+work,2,5,1,4,1,0.167,body,"anxiety, appointment, mouth, relief",avoidance
+management,3,3,1,2,2,0.2,friend,"body, doctor","anxiety, tooth"
+appointment,3,2,1,1,2,0.25,tooth,work,"mouth, pain"
+friend,3,2,1,1,2,0.25,management,mouth,"anxiety, avoidance"
+body,2,2,1,1,1,0.333,work,management,gum

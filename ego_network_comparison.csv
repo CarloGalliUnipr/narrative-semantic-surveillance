@@ -1,0 +1,21 @@
+sentence,concepts
+The dentist said it,['doctor']
+"and I thought, okay, something with my gums.",['gum']
+You stand at the sink and your body is already reminding you that something is wrong before you've even had coffee.,['body']
+At work I'd turn my head slightly when I talked.,['work']
+"I just started avoiding things that I hadn't even thought about before, things that were just automatic.",['avoidance']
+"My daughter kept asking me to come to her friend's dinner — she has these gatherings, quite close people, you know, everybody talks close, you share food.",['friend']
+I just couldn't manage the anxiety of being there and worrying the whole time.,"['anxiety', 'management']"
+I also started looking at my teeth constantly.,['tooth']
+I'd sit in the car waiting for my husband and just open my phone and look.,['waiting']
+"The gums look lower, sort of pulled back, and the teeth look longer, wrong.","['gum', 'tooth']"
+Not my teeth.,['tooth']
+Somebody else's mouth.,['mouth']
+I go to checkups.,['appointment']
+The pain comes and goes.,['pain']
+Other days there's this dull pressure around certain teeth and I can't stop touching them with my tongue.,['tooth']
+but that doesn't help.,['support']
+What worries me most is what comes next.,['anxiety']
+The dentist mentioned bone loss and I keep turning that phrase over.,['doctor']
+And I keep thinking about being old and having no teeth and being one of those women who can't eat properly and it sounds ridiculous,['tooth']
+From a gum problem to a very specific image of myself at seventy-five.,"['gum', 'problem', 'self']"

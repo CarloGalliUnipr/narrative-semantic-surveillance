@@ -1,0 +1,13 @@
+metric,value
+T1 nodes,16.0
+T2 nodes,13.0
+Persistent nodes,11.0
+New nodes in T2,2.0
+Lost nodes after T1,5.0
+T1 edges,26.0
+T2 edges,17.0
+Persistent edges,3.0
+New edges in T2,14.0
+Lost edges after T1,23.0
+Node Jaccard similarity,0.611
+Edge Jaccard similarity,0.075

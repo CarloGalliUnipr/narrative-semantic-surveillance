@@ -1,0 +1,12 @@
+concept,raw_rank,raw_semantic_drift,min_n,n_status,interpretation_gate
+self,1.0,0.9309494495391846,1,below_exploratory_threshold,not_admitted_low_n
+body,2.0,0.8316938877105713,1,below_exploratory_threshold,not_admitted_low_n
+friend,3.0,0.8265122175216675,1,below_exploratory_threshold,not_admitted_low_n
+appointment,4.0,0.7971135377883911,1,below_exploratory_threshold,not_admitted_low_n
+work,5.0,0.7895422577857971,1,below_exploratory_threshold,not_admitted_low_n
+management,6.0,0.7121396064758301,1,below_exploratory_threshold,not_admitted_low_n
+pain,7.0,0.48203951120376587,1,below_exploratory_threshold,not_admitted_low_n
+anxiety,8.0,0.47477012872695923,1,below_exploratory_threshold,not_admitted_low_n
+mouth,9.0,0.46751105785369873,1,below_exploratory_threshold,not_admitted_low_n
+doctor,10.0,0.4616124629974365,1,below_exploratory_threshold,not_admitted_low_n
+tooth,11.0,0.236294686794281,1,below_exploratory_threshold,not_admitted_low_n

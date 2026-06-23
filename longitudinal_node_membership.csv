@@ -1,0 +1,12 @@
+concept,community_T1,community_T2,co_members_T1,co_members_T2,co_member_jaccard
+appointment,2,2,"mouth, pain",tooth,0.0
+pain,2,0,"appointment, mouth","home, relief",0.0
+mouth,2,3,"appointment, pain","body, friend, management, work",0.0
+self,3,1,"gum, problem, tooth, waiting","anxiety, doctor",0.0
+tooth,3,2,"gum, problem, self, waiting",appointment,0.0
+management,1,3,"anxiety, doctor, friend, support","body, friend, mouth, work",0.143
+friend,1,3,"anxiety, doctor, management, support","body, management, mouth, work",0.143
+doctor,1,1,"anxiety, friend, management, support","anxiety, self",0.2
+body,0,3,"avoidance, work","friend, management, mouth, work",0.2
+anxiety,1,1,"doctor, friend, management, support","doctor, self",0.2
+work,0,3,"avoidance, body","body, friend, management, mouth",0.2

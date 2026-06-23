@@ -1,0 +1,3 @@
+scenario,expected,n_rows,mean_raw_similarity,mean_raw_drift,n_admitted,n_fdr_significant
+stable_same_context,stable,5,0.9999999,7.152558e-08,0,0
+true_contextual_drift,drift,5,0.69269574,0.30730432,1,1

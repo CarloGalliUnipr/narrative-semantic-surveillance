@@ -1,0 +1,9 @@
+timepoint,community_id,n_nodes,nodes
+T1,0,3,"avoidance, body, work"
+T1,1,5,"anxiety, doctor, friend, management, support"
+T1,3,5,"gum, problem, self, tooth, waiting"
+T1,2,3,"appointment, mouth, pain"
+T2,0,3,"home, pain, relief"
+T2,3,5,"body, friend, management, mouth, work"
+T2,1,3,"anxiety, doctor, self"
+T2,2,2,"appointment, tooth"
